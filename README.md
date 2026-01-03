@@ -74,7 +74,3 @@ SystemScope is **read-only**. It gathers information already present on your mac
 
 ---
 
-### Next Step
-Would you like me to create a **"Sample Output"** section that shows users what a "healthy" vs. a "crashing" report looks like?
-
-```
