@@ -72,5 +72,4 @@ SystemScope is **read-only**. It gathers information already present on your mac
 
 ```
 
----
 
