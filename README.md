@@ -1,7 +1,3 @@
-To make this easy for you, here is the complete, polished Markdown code for your `README.md`.
-
-**Simply click the "Copy" button on the code block below:**
-
 ```markdown
 # 🖥️ SystemScope
 **Advanced Windows Diagnostics & Stability Analyzer**
